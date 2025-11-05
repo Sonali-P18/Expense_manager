@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<form action="" method="POST">
+    {% csrf_token %}
+    <h1>Expenses Manager</h1>
+    {{ form.as_p }}
+    <input type="submit" value="Add Expense">
+
+</form>
+
+
+{% endblock %}
